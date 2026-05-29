@@ -1,0 +1,13 @@
+[project]
+name = "comfyui-seeds3sampler"
+description = "Exposes eta/s_noise/r_1/r_2 controls for ComfyUI's built-in seeds_3 solver. eta=0 gives a clean deterministic 3rd-order exponential sampler that preserves structure/text at high denoise without grain."
+version = "1.0.0"
+license = { text = "MIT" }
+
+[project.urls]
+Repository = "https://github.com/lookuters22/ComfyUI-SEEDS3Sampler"
+
+[tool.comfy]
+PublisherId = "lookuters22"
+DisplayName = "ComfyUI-SEEDS3Sampler"
+Icon = ""
